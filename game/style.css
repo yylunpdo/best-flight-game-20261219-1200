@@ -1,0 +1,13 @@
+/* Skyhaven Ring Run shell: full-viewport canvas, sky-blue fallback while
+   the first frame paints, no scrollbars, no network fonts. */
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden;
+  background: linear-gradient(#2b6fd6, #6db7ef 55%, #2fa3c7);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#game { display: block; cursor: crosshair; touch-action: none; }
+noscript {
+  position: fixed; inset: auto 16px 16px 16px; padding: 14px 18px;
+  background: rgba(8, 28, 48, 0.9); color: #eaf7ff; border-radius: 12px;
+  font-size: 17px; text-align: center;
+}
